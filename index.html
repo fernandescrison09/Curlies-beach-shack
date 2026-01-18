@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Curlies Beach Shack | Anjuna, Goa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --primary:#d35400;
+  --secondary:#2c3e50;
+  --dark:#111;
+}
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Lato',sans-serif;color:#444}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+nav{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 5%;background:#fff;z-index:1000;
+  box-shadow:0 2px 15px rgba(0,0,0,.05)
+}
+.logo{font-size:1.6rem;font-weight:700}
+.logo span{color:var(--primary)}
+.nav-links{display:flex;gap:20px}
+.nav-links a{font-size:.85rem;font-weight:700;text-transform:uppercase}
+.call-nav{
+  background:var(--primary);color:#fff;
+  padding:8px 18px;border-radius:50px
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  text-align:center;color:#fff;padding:0 20px;
+}
+.hero h1{font-family:'Playfair Display',serif;font-size:3.2rem;margin-bottom:15px}
+.hero p{max-width:720px;font-size:1.15rem;margin-bottom:30px}
+.hero-btns{display:flex;gap:15px;flex-wrap:wrap}
+.btn{
+  padding:12px 30px;border-radius:50px;
+  font-weight:700;text-transform:uppercase;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-outline{border:2px solid #fff;color:#fff}
+
+/* SECTIONS */
+.section{padding:80px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-family:'Playfair Display',serif;font-size:2.4rem}
+
+/* MENU */
+.menu-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:35px
+}
+.menu-box{
+  background:#fff;padding:25px;border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,.06);
+  border-top:4px solid var(--primary)
+}
+.menu-box h3{color:var(--primary);margin-bottom:15px}
+.menu-item{display:flex;justify-content:space-between;margin-bottom:10px}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:40px
+}
+.info-card{
+  background:var(--secondary);color:#fff;
+  padding:40px;border-radius:16px
+}
+.info-card h3{margin-bottom:20px}
+.time{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.closed{color:#ff7675;font-weight:700}
+.info-card a{color:#fbc531;font-weight:700}
+
+/* FOOTER */
+footer{
+  background:#111;color:#777;
+  text-align:center;padding:35px
+}
+
+/* FLOATING BUTTONS */
+.float-buttons{
+  position:fixed;bottom:20px;right:20px;
+  display:flex;flex-direction:column;gap:12px;
+  z-index:2000
+}
+.float-btn{
+  width:55px;height:55px;
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:22px;
+  box-shadow:0 8px 20px rgba(0,0,0,.3)
+}
+.float-call{background:#27ae60}
+.float-wa{background:#25d366}
+
+/* MOBILE */
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hero h1{font-size:2.2rem}
+  .contact-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Curlies<span> Beach Shack</span></div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Location</a>
+    <a href="tel:+919545212336" class="call-nav">
+      <i class="fa-solid fa-phone"></i> Call
+    </a>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <h1>Curlies Beach Shack</h1>
+  <p>Night Club • Food Shacks • Water Sports<br>
+     Laid-back area at Anjuna Beach, Monteiro Vaddo, Goa</p>
+  <div class="hero-btns">
+    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+    <a href="https://maps.google.com/?cid=2275617403466601617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ" class="btn btn-outline" target="_blank">Get Directions</a>
+  </div>
+</header>
+
+<section id="menu" class="section">
+  <div class="section-title">
+    <h2>Our Specialties</h2>
+  </div>
+
+  <div class="menu-container">
+    <div class="menu-box">
+      <h3>Beachside Eats</h3>
+      <div class="menu-item"><span>Goan Fish Curry</span><span>Market Price</span></div>
+      <div class="menu-item"><span>Prawn Balchão</span><span>Market Price</span></div>
+      <div class="menu-item"><span>Butter Garlic Squid</span><span>Check Menu</span></div>
+      <div class="menu-item"><span>Seafood Platter</span><span>Check Menu</span></div>
+    </div>
+
+    <div class="menu-box">
+      <h3>Drinks & More</h3>
+      <div class="menu-item"><span>Signature Cocktails</span><span>Varies</span></div>
+      <div class="menu-item"><span>Chilled Beer</span><span>Varies</span></div>
+      <div class="menu-item"><span>Continental Snacks</span><span>Varies</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="contact-grid">
+
+    <div class="info-card">
+      <h3>Timings & Details</h3>
+      <div class="time"><span>Check-in</span><span>2:00 PM</span></div>
+      <div class="time"><span>Check-out</span><span>11:00 AM</span></div>
+      
+      <br>
+      <p><strong>Address:</strong><br>
+      H.No 779/2 st Michael Vaddo Before Curlies Zululand Cottage, Monteiro Vaddo, Anjuna, Goa 403509, India</p>
+      <p><strong>Plus Code:</strong> HP9R+QV Anjuna, Goa</p>
+
+      <br>
+      <a href="tel:+919545212336">📞 +91 95452 12336</a><br>
+      <a href="https://wa.me/919545212336" target="_blank">💬 Message Us</a>
+    </div>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.205273760447!2d73.7421889!3d15.569435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfea000124cf61%3A0x1f949d9bc252d491!2sCurlies%20beach%20shack!5e0!3m2!1sen!2sin!4v1705600000000!5m2!1sen!2sin"
+      width="100%" height="450"
+      style="border:0;border-radius:16px"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <strong>Curlies Beach Shack</strong><br>
+     Monteiro Vaddo, Anjuna, Goa</p>
+</footer>
+
+<div class="float-buttons">
+  <a href="tel:+919545212336" class="float-btn float-call">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+  <a href="https://wa.me/919545212336" target="_blank" class="float-btn float-wa">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+</body>
+</html>
